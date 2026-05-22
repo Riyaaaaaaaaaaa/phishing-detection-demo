@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Detection Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">PhishGuard</div>
+      <a href="#demo" class="nav-link">Try Demo</a>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Cybersecurity Frontend Project</p>
+      <h1>Phishing Detection Demo</h1>
+      <p>
+        A browser-based demo that analyzes suspicious email content and highlights
+        common phishing indicators such as urgent language, suspicious links,
+        credential requests, and financial keywords.
+      </p>
+      <a href="#demo" class="button">Analyze an Email</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <div>
+        <p class="eyebrow">What it does</p>
+        <h2>Simple risk scoring for suspicious messages.</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <h3>Keyword Detection</h3>
+          <p>Checks for urgent, financial, and credential-related phrases.</p>
+        </article>
+        <article>
+          <h3>Link Analysis</h3>
+          <p>Flags shortened links, suspicious domains, and mismatched URL patterns.</p>
+        </article>
+        <article>
+          <h3>Risk Report</h3>
+          <p>Generates a clear low, medium, or high risk result with explanations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo" class="section demo-card">
+      <div class="section-title">
+        <p class="eyebrow">Live Demo</p>
+        <h2>Paste an email message below.</h2>
+      </div>
+
+      <div class="sample-buttons">
+        <button data-sample="safe">Load Safe Sample</button>
+        <button data-sample="medium">Load Medium Risk Sample</button>
+        <button data-sample="high">Load High Risk Sample</button>
+      </div>
+
+      <textarea id="emailInput" placeholder="Paste email text here..."></textarea>
+
+      <div class="actions">
+        <button id="analyzeBtn" class="button">Analyze Message</button>
+        <button id="clearBtn" class="button secondary">Clear</button>
+      </div>
+
+      <section id="result" class="result hidden" aria-live="polite">
+        <div class="risk-header">
+          <div>
+            <p class="eyebrow">Result</p>
+            <h3 id="riskLabel">Risk Level</h3>
+          </div>
+          <span id="scoreBadge">0/100</span>
+        </div>
+
+        <div class="meter">
+          <div id="meterFill"></div>
+        </div>
+
+        <div class="findings">
+          <h4>Detected Indicators</h4>
+          <ul id="findingsList"></ul>
+        </div>
+      </section>
+    </section>
+
+    <section class="section disclaimer">
+      <h2>Project Note</h2>
+      <p>
+        This is an educational frontend demo. It does not replace real email
+        security tools, machine learning filters, or professional phishing analysis.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for cybersecurity learning and portfolio demonstration.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
